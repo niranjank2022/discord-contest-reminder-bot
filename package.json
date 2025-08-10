@@ -1,0 +1,28 @@
+{
+  "name": "discord-contest-reminder-bot",
+  "version": "1.0.0",
+  "description": "Discord Bot to remind about the contests especially in Leetcode and Codeforces for our Buddies For Buddies Discord community.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/niranjank2022/discord-contest-reminder-bot.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/niranjank2022/discord-contest-reminder-bot/issues"
+  },
+  "homepage": "https://github.com/niranjank2022/discord-contest-reminder-bot#readme",
+  "dependencies": {
+    "discord.js": "^14.21.0",
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0",
+    "mongodb": "^6.18.0",
+    "node-fetch": "^3.3.2"
+  }
+}
